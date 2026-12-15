@@ -4,7 +4,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-2.x-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-orange.svg)
 
-一个基于 Python 的本地 Excel 名单核对工具，提供图形界面，支持拖拽导入两份表格，按指定主键列进行比对，并自动生成差异报告。
+基于 Python + Pandas + Tkinter 的本地 Excel 名单核对工具，支持拖拽导入、指定主键比对和差异报告导出。
 
 ## 项目背景
 
